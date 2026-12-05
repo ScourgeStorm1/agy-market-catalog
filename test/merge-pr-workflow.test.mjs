@@ -110,6 +110,7 @@ test('All .github/workflows/*.yml pass LF/BOM, YAML syntax, fork-safety, and con
     'pr-gate.yml',
     'regate.yml',
     'sync-catalog.yml',
+    'sync-stars.yml',
   ]);
 
   for (const wf of wfFiles) {
@@ -126,6 +127,7 @@ test('All .github/workflows/*.yml pass LF/BOM, YAML syntax, fork-safety, and con
     'pr-gate.yml',
     'regate.yml',
     'sync-catalog.yml',
+    'sync-stars.yml',
   ]) {
     const raw = readFileSync(join(WORKFLOWS_DIR, stateWf), 'utf8');
     assert.match(raw, /group:\s*catalog-state-publish/, `${stateWf} missing shared concurrency group`);
@@ -185,6 +187,12 @@ test('All .github/workflows/*.yml pass LF/BOM, YAML syntax, fork-safety, and con
   const syncWf = readFileSync(join(WORKFLOWS_DIR, 'sync-catalog.yml'), 'utf8');
   assert.ok(syncWf.includes('node scripts/sync-readme-tables.mjs --write'));
   assert.ok(syncWf.includes('README.md') && syncWf.includes('README.en.md'));
+
+  const syncStarsWf = readFileSync(join(WORKFLOWS_DIR, 'sync-stars.yml'), 'utf8');
+  assert.ok(syncStarsWf.includes('node scripts/sync-stars.mjs'));
+  assert.ok(syncStarsWf.includes('node scripts/build-catalog.mjs'));
+  assert.ok(syncStarsWf.includes('node scripts/sync-readme-tables.mjs --write'));
+  assert.ok(syncStarsWf.includes('gh-pages:gh-pages'));
 });
 
 test('admit-pr-helper parseDiffOutput handles renames, limits, and forbidden paths', () => {

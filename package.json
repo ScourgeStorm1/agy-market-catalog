@@ -29,6 +29,7 @@
     "validate": "node scripts/validate-entries.mjs",
     "check:submission": "node scripts/check-submission.mjs",
     "sync": "node scripts/sync-releases.mjs",
+    "sync:stars": "node scripts/sync-stars.mjs",
     "crawl": "node scripts/crawl-topics.mjs",
     "build": "node scripts/build-catalog.mjs",
     "sync:readme": "node scripts/sync-readme-tables.mjs --write",

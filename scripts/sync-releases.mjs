@@ -310,6 +310,19 @@ export function evaluateRepoSyncUpdate({
     events.push(`SYNCED_VERSION:${updatedLedger.canonicalName}@${sem.version}`);
   }
 
+  if (
+    updatedLock.latest &&
+    updatedLock.versions?.[updatedLock.latest] &&
+    typeof repoByNumericId?.stargazers_count === 'number' &&
+    Number.isFinite(repoByNumericId.stargazers_count)
+  ) {
+    const nextStars = Math.max(0, Math.trunc(repoByNumericId.stargazers_count));
+    if (Number(updatedLock.versions[updatedLock.latest].stars || 0) !== nextStars) {
+      updatedLock.versions[updatedLock.latest].stars = nextStars;
+      events.push(`STARS_UPDATED:${updatedLedger.canonicalName}:${nextStars}`);
+    }
+  }
+
   stripHistoricalLockReadmes(updatedLock);
 
   return { ledgerRecord: updatedLedger, lockRecord: updatedLock, events, probeNpmMirrorPackage };
