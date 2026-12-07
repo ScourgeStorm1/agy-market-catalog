@@ -1,0 +1,6 @@
+url: https://github.com/ScourgeStorm1/codex-hub
+pluginRoot: .
+category: agents-reasoning
+description:
+  zh: "零依赖桥接 Antigravity 与本机无头 OpenAI codex-cli：热驻留 9 工具 stdio MCP（含原生代码审查、会话分叉、图片附件与异步并行调度）、OS 级 SQLite 写锁、三栏内置 AGY 对话分屏与产出 Diff 追踪。"
+  en: "Zero-dependency bridge from Antigravity to local headless OpenAI codex-cli with 9 stdio MCP tools (native code review, session fork, image attachments, async parallel jobs), OS-level SQLite write locks, split AGY viewer, and Git diff tracking."
