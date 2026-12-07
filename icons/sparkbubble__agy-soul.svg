@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="prismBody" x1="22" y1="16" x2="106" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="48%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="prismInner" x1="30" y1="24" x2="98" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#2E1065"/>
+      <stop offset="100%" stop-color="#3B0764"/>
+    </linearGradient>
+    <linearGradient id="prismRim" x1="18" y1="18" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="facetTop" x1="64" y1="18" x2="42" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5B4FC" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="facetWarm" x1="94" y1="68" x2="64" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="amberSpark" x1="56" y1="34" x2="80" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="42%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="violetSpark" x1="36" y1="62" x2="58" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#DDD6FE"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="orbitArc" x1="36" y1="84" x2="92" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FDE68A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer high-contrast faceted diamond prism (safe margin >= 11%) -->
+  <path
+    d="M64 16 C67 16 70 17.5 72.5 20 L108 55.5 C110.5 58 112 61 112 64 C112 67 110.5 70 108 72.5 L72.5 108 C70 110.5 67 112 64 112 C61 112 58 110.5 55.5 108 L20 72.5 C17.5 70 16 67 16 64 C16 61 17.5 58 20 55.5 L55.5 20 C58 17.5 61 16 64 16 Z"
+    fill="url(#prismBody)"
+    stroke="#1E1B4B"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner deep crystal bed so sparks stay luminous on both light and dark themes -->
+  <path
+    d="M64 21.5 L106.5 64 L64 106.5 L21.5 64 Z"
+    fill="url(#prismInner)"
+    stroke="url(#prismRim)"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Subtle prism facets -->
+  <path d="M64 22.5 L22.5 64 L64 56 Z" fill="url(#facetTop)"/>
+  <path d="M105.5 64 L64 105.5 L64 72 Z" fill="url(#facetWarm)"/>
+
+  <!-- Intertwined bond arc connecting the dual sparks -->
+  <path
+    d="M41 79 C42 56 60 40 85 45 C89 46 91 49 90 53 C87 69 72 86 50 86"
+    stroke="url(#orbitArc)"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+
+  <!-- Primary soul spark (amber-ivory 4-point star) -->
+  <path
+    d="M70 35 C71.6 49 76.2 53.6 90 55.2 C76.2 56.8 71.6 61.4 70 75.4 C68.4 61.4 63.8 56.8 50 55.2 C63.8 53.6 68.4 49 70 35 Z"
+    fill="url(#amberSpark)"
+  />
+
+  <!-- Companion soul spark (violet-pearl 4-point star) -->
+  <path
+    d="M48 63 C49.1 72 52.1 75 61 76.1 C52.1 77.2 49.1 80.2 48 89.2 C46.9 80.2 43.9 77.2 35 76.1 C43.9 75 46.9 72 48 63 Z"
+    fill="url(#violetSpark)"
+  />
+
+  <!-- Crisp central core glint -->
+  <circle cx="70" cy="55.2" r="2.8" fill="#FFFFFF"/>
+  <circle cx="48" cy="76.1" r="1.9" fill="#FFFFFF"/>
+</svg>

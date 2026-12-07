@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- 背层多格式色卡：Google Yellow (#FBBC04) 与 Google Red (#EA4335) -->
+  <rect x="28" y="14" width="66" height="86" rx="12" transform="rotate(6 61 57)" fill="#FBBC04" />
+  <rect x="22" y="16" width="66" height="86" rx="12" transform="rotate(-4 55 59)" fill="#EA4335" />
+  <!-- 主文档页：Google Blue (#4285F4) 无边框圆角纸张 + 深蓝折角 (#1967D2) -->
+  <path d="M22 26C22 19.3726 27.3726 14 34 14H66L90 38V98C90 104.627 84.6274 110 78 110H34C27.3726 110 22 104.627 22 98V26Z" fill="#4285F4" />
+  <path d="M66 14L90 38H74C69.5817 38 66 34.4183 66 30V14Z" fill="#1967D2" />
+  <!-- 文档内简洁白色排版横条 -->
+  <rect x="34" y="48" width="42" height="6" rx="3" fill="#FFFFFF" />
+  <rect x="34" y="61" width="34" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.88" />
+  <rect x="34" y="74" width="24" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.75" />
+  <!-- 右下角 Google Lens / 放大镜简洁预览环（白底外环 + Google Green #34A853 & Blue 镜片） -->
+  <circle cx="84" cy="84" r="22" fill="#FFFFFF" />
+  <circle cx="84" cy="84" r="16" stroke="#34A853" stroke-width="6" />
+  <circle cx="84" cy="84" r="6" fill="#4285F4" />
+  <path d="M97 97L108 108" stroke="#34A853" stroke-width="8" stroke-linecap="round" />
+</svg>

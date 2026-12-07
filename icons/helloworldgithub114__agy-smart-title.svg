@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Smart Title">
+  <defs>
+    <linearGradient id="st-bg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#172033"/>
+      <stop offset="100%" stop-color="#0f1522"/>
+    </linearGradient>
+    <linearGradient id="st-accent" x1="14" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="st-spark" x1="39" y1="13" x2="51" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#st-bg)" stroke="#29354d" stroke-width="1.5"/>
+  <!-- 对话卡片轮廓 -->
+  <path d="M15 21C15 17.686 17.686 15 21 15H34C35.105 15 36 15.895 36 17C36 18.105 35.105 19 34 19H21C19.895 19 19 19.895 19 21V40C19 41.105 19.895 42 21 42H26.5C27.1 42 27.67 42.268 28.05 42.732L32 47.56L35.95 42.732C36.33 42.268 36.9 42 37.5 42H43C44.105 42 45 41.105 45 40V31C45 29.895 45.895 29 47 29C48.105 29 49 29.895 49 31V40C49 43.314 46.314 46 43 46H38.45L33.55 51.99C32.75 52.968 31.25 52.968 30.45 51.99L25.55 46H21C17.686 46 15 43.314 15 40V21Z" fill="url(#st-accent)" fill-opacity="0.92"/>
+  <!-- 标题栏主线条与副线条 -->
+  <rect x="23" y="25.5" width="16" height="4" rx="2" fill="#f8fafc"/>
+  <rect x="23" y="33" width="11" height="3" rx="1.5" fill="#94a3b8" fill-opacity="0.85"/>
+  <!-- 右上角智能提炼星芒 -->
+  <path d="M45 11.5L46.95 17.05L52.5 19L46.95 20.95L45 26.5L43.05 20.95L37.5 19L43.05 17.05L45 11.5Z" fill="url(#st-spark)"/>
+</svg>
